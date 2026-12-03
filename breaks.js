@@ -45,9 +45,9 @@ window.BREAKS = [
     start: "2026-12-19",
     end: "2027-01-10",
     deskClosedDays: [["2026-12-23", "2027-01-03"]],
-    deskNote: "Break hours vary. Dec 20 → 22 and Jan 4 → 6: 10am → 6pm. Jan 7 → 8: 8am → 8pm. Jan 9 → 10: 8am → 10pm.",
+    deskNote: "Break hours vary. Sat, Dec 19: 8am → 8pm. Dec 20 → 22 and Jan 4 → 6: 10am → 6pm. Jan 7 → 8: 8am → 8pm. Jan 9 → 10: 8am → 10pm.",
     dutyNumber: "(616) 826-5859",
     dutyNumberUntil: "2027-01-07",
-    note: "Move out by 5pm Saturday, Dec 19, unless you submitted a Winter Break Stay Request in myHousing. Campus and dining are closed for most of break, and lockouts may take 1 to 2 hours. Residents can return Jan 9 and 10."
+    note: "Move out by 5pm Saturday, Dec 19, unless you completed a Winter Break Stay Request in myHousing. Break stays run through Fri, Jan 8, and everyone can return Sat, Jan 9 or Sun, Jan 10. Campus and dining are closed for most of break, and lockouts may take 1 to 2 hours. Full details are in the Winter break section below."
   },
 ];

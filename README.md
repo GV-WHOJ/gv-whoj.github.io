@@ -42,6 +42,10 @@ A search box filters the full page as the resident types. Searching "printer", f
 
 Locked out or lost something, mail and packages, work orders and repairs, laundry, Wi-Fi and devices, guests and parking, dining, printing, getting around, campus life, living together, support and campus resources, and a section introducing the housing staff (CD and RAs). The sections are grouped under "Living in WHOJ" and "Thriving in and around campus", and a side index lets residents jump between them.
 
+### Seasonal sections
+
+Some sections only matter for a short time, like Winter break (move out, stay requests, desk and mail hours, who to call) and Overnight building access. A section in the page's `S` list can carry an `until` date (YYYY-MM-DD). It shows through that day and is gone the day after. A quick link in the common needs row can do the same with `data-until`. The Winter break section and its quick link end on January 11, 2027, when regular hours resume. The Winter Break entry in `breaks.js` carries the dates, desk hours, and break duty phone, and follows the official GVSU university break page.
+
 ### Event banner
 
 On the day an RA event happens, a banner at the top shows the title, a short description, the location, and the time. Several events on the same day stack, earliest first. An event with an end time shows "Happening now" while it is on and disappears when it ends. An event with no end time stays up all day.
