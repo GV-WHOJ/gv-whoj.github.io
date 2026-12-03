@@ -639,7 +639,7 @@ function setStatus() {
   document.getElementById("dutyCall").href = "tel:" + num.replace(/\D/g, "");
   document.getElementById("dutyName").textContent = alt ? "Break Duty Phone" : "WHOJ RA Duty Phone";
   document.getElementById("dutyBreak").hidden = !br;
-  if (br) document.getElementById("dutyBreak").textContent = alt ? `Use this number for ${br.name}. Answered 24 hours.` : `On 24 hours for ${br.name}.`;
+  if (br) document.getElementById("dutyBreak").textContent = alt ? `Call this number for ${br.name} when the desk is closed.` : `On 24 hours for ${br.name}.`;
   renderBanner();
   renderEvents();
   syncStack();

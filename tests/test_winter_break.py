@@ -47,6 +47,7 @@ with sync_playwright() as p:
         pg, _ = open_at(b, vp, "2026-12-19T12:00")
         check(f"{label}: Dec 19 desk note has Saturday hours", "Sat, Dec 19: 8am → 8pm" in pg.locator("#deskClosed").inner_text())
         check(f"{label}: break duty phone shown", pg.locator("#dutyNum").inner_text() == "(616) 826-5859")
+        check(f"{label}: card says to call it when the desk is closed", "when the desk is closed" in pg.locator("#dutyBreak").inner_text(), pg.locator("#dutyBreak").inner_text())
         pg, _ = open_at(b, vp, "2026-12-26T12:00")
         check(f"{label}: desk shows closed Dec 26", "Closed today for break" in pg.locator("#deskClosed").inner_text())
         pg, _ = open_at(b, vp, "2027-01-08T12:00")
